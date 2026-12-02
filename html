@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PINO GAMES – Deine Spielewelt</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5fb;color:#17233b;font-family:Arial,sans-serif}
+header{background:linear-gradient(120deg,#5635d9,#167ee8);color:white;padding:25px 6%;box-shadow:0 4px 18px #17233b25}
+nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:30px;font-weight:900;letter-spacing:1px}
+nav a{color:white;text-decoration:none;font-weight:bold;margin-left:18px}
+.hero{padding:55px 6%;background:linear-gradient(120deg,#e7eaff,#d9f1ff)}
+.hero h1{font-size:clamp(34px,6vw,58px);margin:0 0 12px}
+.hero p{font-size:18px;color:#52617c;max-width:600px;line-height:1.5}
+.hero a{display:inline-block;background:#5635d9;color:white;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:12px}
+main{padding:35px 6%}
+.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.section-title h2{font-size:27px}
+.search{width:min(100%,300px);padding:13px;border:1px solid #d5dbea;border-radius:12px;font-size:16px}
+.categories{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0 25px}
+.categories button{border:0;background:white;color:#33415c;padding:11px 16px;border-radius:30px;font-weight:bold;cursor:pointer}
+.categories button.active{background:#5635d9;color:white}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 5px 18px #17233b12;transition:.2s}
+.card:hover{transform:translateY(-4px)}
+.art{height:155px;display:flex;align-items:center;justify-content:center;font-size:65px;color:white}
+.purple{background:linear-gradient(135deg,#6045df,#a77aff)}
+.green{background:linear-gradient(135deg,#168d66,#83c94e)}
+.blue{background:linear-gradient(135deg,#167ee8,#65c9e8)}
+.orange{background:linear-gradient(135deg,#ef8533,#f3c35c)}
+.red{background:linear-gradient(135deg,#d94b67,#ff9a8b)}
+.card-content{padding:18px}
+.card h3{margin:0 0 8px;font-size:21px}
+.card p{color:#69758a;line-height:1.4;min-height:40px}
+.tag{display:inline-block;background:#edf0ff;color:#5635d9;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:bold}
+.play{display:block;text-align:center;margin-top:16px;padding:12px;background:#5635d9;color:white;border-radius:10px;text-decoration:none;font-weight:bold}
+.disabled{background:#e8ebf2;color:#69758a;cursor:default}
+footer{background:#17233b;color:#dce5f5;padding:30px 6%;margin-top:30px}
+footer p{margin:7px 0}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">🎮 PINO GAMES</div>
+<div>
+<a href="#spiele">Spiele</a>
+<a href="#ueber">Über uns</a>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Willkommen bei PINO GAMES!</h1>
+<p>Deine Spielewelt. Hier entstehen unsere eigenen Spiele – von spannenden Abenteuern bis zu großen Simulationen.</p>
+<a href="#spiele">🎮 Spiele entdecken</a>
+</section>
+
+<main id="spiele">
+<div class="section-title">
+<h2>Unsere Spiele</h2>
+<input class="search" id="search" placeholder="🔎 Spiel suchen...">
+</div>
+
+<div class="categories">
+<button class="active" data-category="Alle">Alle</button>
+<button data-category="Abenteuer">Abenteuer</button>
+<button data-category="Simulation">Simulation</button>
+<button data-category="Aufbauen">Aufbauen</button>
+<button data-category="Sonstiges">Sonstiges</button>
+</div>
+
+<div class="games" id="games">
+
+<article class="card" data-category="Simulation" data-name="Faller Game">
+<div class="art purple">🏫</div>
+<div class="card-content">
+<span class="tag">Simulation</span>
+<h3>Faller Game</h3>
+<p>Erkunde das Klassenzimmer und hilf Faller bei seinen Aufgaben.</p>
+<a class="play" href="https://pino0111.github.io/faller-game/">▶ Jetzt spielen</a>
+</div>
+</article>
+
+<article class="card" data-category="Abenteuer" data-name="Fantasy Adventure">
+<div class="art green">🌲</div>
+<div class="card-content">
+<span class="tag">Abenteuer</span>
+<h3>Fantasy Adventure</h3>
+<p>Ein großes Abenteuer in einer geheimnisvollen Welt.</p>
+<span class="play disabled">In Entwicklung</span>
+</div>
+</article>
+
+<article class="card" data-category="Simulation" data-name="City Simulator">
+<div class="art blue">🏙️</div>
+<div class="card-content">
+<span class="tag">Simulation</span>
+<h3>City Simulator</h3>
+<p>Baue und entdecke deine eigene Stadt.</p>
+<span class="play disabled">In Entwicklung</span>
+</div>
+</article>
+
+<article class="card" data-category="Aufbauen" data-name="Supermarket Tycoon">
+<div class="art orange">🛒</div>
+<div class="card-content">
+<span class="tag">Aufbauen</span>
+<h3>Supermarket Tycoon</h3>
+<p>Eröffne deinen eigenen Supermarkt und entwickle ihn weiter.</p>
+<span class="play disabled">In Entwicklung</span>
+</div>
+</article>
+
+<article class="card" data-category="Aufbauen" data-name="BlockWorld">
+<div class="art red">🌍</div>
+<div class="card-content">
+<span class="tag">Aufbauen</span>
+<h3>BlockWorld</h3>
+<p>Entdecke eine Welt und baue deine eigene Umgebung.</p>
+<span class="play disabled">In Entwicklung</span>
+</div>
+</article>
+
+</div>
+</main>
+
+<footer id="ueber">
+<h2>🎮 PINO GAMES</h2>
+<p>Ein eigenes Spiele-Studio.</p>
+<p>Alle Spiele werden von uns selbst entwickelt.</p>
+<p>© 2026 PINO GAMES</p>
+</footer>
+
+<script>
+let selected="Alle";
+const buttons=document.querySelectorAll(".categories button");
+const cards=document.querySelectorAll(".card");
+const search=document.getElementById("search");
+
+function filterGames(){
+ const term=search.value.toLowerCase();
+ cards.forEach(card=>{
+  const categoryMatch=selected==="Alle"||card.dataset.category===selected;
+  const textMatch=card.dataset.name.toLowerCase().includes(term);
+  card.style.display=categoryMatch&&textMatch?"block":"none";
+ });
+}
+buttons.forEach(button=>{
+ button.addEventListener("click",()=>{
+  buttons.forEach(b=>b.classList.remove("active"));
+  button.classList.add("active");
+  selected=button.dataset.category;
+  filterGames();
+ });
+});
+search.addEventListener("input",filterGames);
+</script>
+</body>
+</html>
